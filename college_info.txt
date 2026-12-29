@@ -1,0 +1,73 @@
+College Name: ABC Engineering College
+
+Courses:
+Computer Science Engineering
+Information Technology
+Electronics and Communication
+Artificial Intelligence and Data Science
+
+Admission:
+Students can apply through the admission office.
+
+Documents Required:
+10th Marksheet
+12th Marksheet
+Transfer Certificate
+Community Certificate
+Passport Size Photo
+
+Facilities:
+Library
+Computer Labs
+Hostel
+Transport
+Sports
+
+Placement:
+Placement training and interview preparation.
+
+--------------------------------
+College Name: XYZ Institute of Technology
+
+Courses:
+Computer Science Engineering
+Information Technology
+Mechanical Engineering
+Electrical and Electronics Engineering
+Artificial Intelligence and Data Science
+
+Admission:
+Students can apply online or visit the college admission office.
+
+Documents Required:
+10th Marksheet
+12th Marksheet
+Transfer Certificate
+Aadhar Card
+Community Certificate
+Passport Size Photo
+
+Facilities:
+Digital Library
+Computer Laboratories
+Hostel
+Transport
+Sports Ground
+Wi-Fi Campus
+
+Placement:
+The college provides placement training, internships,
+aptitude training and technical interview preparation.
+
+College Location:
+Coimbatore, Tamil Nadu, India.
+
+College Timings:
+Monday to Friday: 9:00 AM to 4:00 PM.
+Saturday: 9:00 AM to 1:00 PM.
+
+Contact Information:
+Admission Office: 9876543211
+Email: admission@xyzcollege.com
+Website: www.xyzcollege.com
+--------------------------------
